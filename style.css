@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.sidebar{
+    background-color: #7ebff8;
+    width: 15vw;
+    height: 100vh;
+    font-family:'Fira Sans', sans-serif;
+    position: fixed;
+}
+.sidebar nav{
+    padding: 13px;
+}
+.sidebar nav li{
+    padding: 30px 10px;
+    list-style: none;
+    font-size: 15px;
+    font-weight: 400;
+}
+.sidebar nav li a{
+    text-decoration: none;
+    color: white;
+}
+.sidebar nav li a:hover {
+    font-weight: bold;
+}
+.main{
+    width: 85vw;
+    margin-left: 15vw;
+    font-family: 'Fira Sans', sans-serif;
+}
+.container{
+    display: flex;
+}
+.infocontainer{
+    margin: 10vh auto;
+    height: 80vh;
+    width: 80% ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.devInfo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.hello{
+    font-size: 45px;
+}
+.name{
+    font-size: 45px;
+}
+.about{
+    font-size: 35px;
+    color: #555;
+}
+.moreabout{
+    font-size: 18px;
+    margin-top: 15px;
+    color: #666;
+    line-height: 1.5;
+}
+.devPic img{
+    height: 60vh;
+    border-radius: 20px;
+}
+.buttons button{
+    margin-top: 34px;
+    margin-right: 20px;
+    padding: 13px 25px;
+    border-radius: 14px;
+    color: white;
+    background-color: #7ebff8;
+    border: 2px solid #7ebff8;
+    cursor: pointer;
+    font-weight: bold;
+}
+.buttons button:hover{
+    color:#7ebff8;
+    background-color:white;
+}
+
+/* Common Layout Containers */
+.intro-container, .services-container, .blog-container, .contactform {
+    padding: 60px;
+    max-width: 900px;
+}
+.intro-container h1, .services-container h1, .blog-container h1, .contactform h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #333;
+}
+.intro-container p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Intro Page Skills Layout */
+.intro-container h2 {
+    margin-bottom: 20px;}
+
+/* Services Layout Grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+.service-card {
+    background-color: #f4f9ff;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #7ebff8;
+}
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #222;
+}
+.service-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #666;
+}
+
+
+/* Contact Form */
+.form-control {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Fira Sans', sans-serif;
+}
+.form-label {
+    font-weight: bold;
+    color: #444;
+}
+.form-text {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.form-check-input {
+    width: 18px;
+    height: 18px;
+}
+.submitButton{
+    padding: 13px 30px;
+    margin-top: 25px;
+    border-radius: 14px;
+    color: white;
+    background-color: #7ebff8;
+    border: 2px solid #7ebff8;
+    font-weight: bold;
+    cursor: pointer;
+}
+.submitButton:hover{
+    background-color: white;
+    color: #7ebff8;
+}
